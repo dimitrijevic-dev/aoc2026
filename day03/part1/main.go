@@ -8,7 +8,7 @@ import (
 
 func main() {
 
-	raw, _ := os.ReadFile("day03/input.txt")
+	raw, _ := os.ReadFile("day03/part1/input.txt")
 	split := strings.Split(string(raw), "\r\n")
 	s, x, y := 0, 0, 0
 
